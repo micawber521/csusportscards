@@ -666,6 +666,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 927,
+    "slug": "1997-skybox-z-force-shareef-abdur-rahim-53-927",
+    "title": "Shareef Abdur-Rahim #53 | 1997 Skybox Z Force | Vancouver Grizzlies",
+    "player": "Shareef Abdur-Rahim",
+    "number": "53",
+    "year": "1997",
+    "set": "Skybox Z Force",
+    "sport": "Basketball",
+    "team": "Vancouver Grizzlies",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1997-skybox-z-force-shareef-abdur-rahim-53-927-front.webp",
+    "front_sm": "/cards/1997-skybox-z-force-shareef-abdur-rahim-53-927-front-sm.webp",
+    "back": "/cards/1997-skybox-z-force-shareef-abdur-rahim-53-927-back.webp",
+    "back_sm": "/cards/1997-skybox-z-force-shareef-abdur-rahim-53-927-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 933,
     "slug": "1996-fleer-alonzo-mourning-292-933",
     "title": "Alonzo Mourning #292 | 1996 Fleer | Miami Heat",
