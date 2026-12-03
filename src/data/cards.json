@@ -1008,6 +1008,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 1741,
+    "slug": "1996-fleer-malik-sealy-49-1741",
+    "title": "Malik Sealy #49 | 1996 Fleer | Los Angeles Clippers",
+    "player": "Malik Sealy",
+    "number": "49",
+    "year": "1996",
+    "set": "Fleer",
+    "sport": "Basketball",
+    "team": "Los Angeles Clippers",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1996-fleer-malik-sealy-49-1741-front.webp",
+    "front_sm": "/cards/1996-fleer-malik-sealy-49-1741-front-sm.webp",
+    "back": "/cards/1996-fleer-malik-sealy-49-1741-back.webp",
+    "back_sm": "/cards/1996-fleer-malik-sealy-49-1741-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 1787,
     "slug": "1994-collectors-choice-scottie-pippen-169-1787",
     "title": "Scottie Pippen #169 | 1994 Collector's Choice | Chicago Bulls",
