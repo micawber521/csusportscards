@@ -1116,6 +1116,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 2085,
+    "slug": "1996-skybox-usa-basketball-anfernee-hardaway-11-2085",
+    "title": "Anfernee Hardaway #11 | 1996 Skybox USA Basketball | Orlando Magic",
+    "player": "Anfernee Hardaway",
+    "number": "11",
+    "year": "1996",
+    "set": "Skybox USA Basketball",
+    "sport": "Basketball",
+    "team": "Orlando Magic",
+    "condition": "Near mint or better",
+    "price_cents": 195,
+    "front": "/cards/1996-skybox-usa-basketball-anfernee-hardaway-11-2085-front.webp",
+    "front_sm": "/cards/1996-skybox-usa-basketball-anfernee-hardaway-11-2085-front-sm.webp",
+    "back": "/cards/1996-skybox-usa-basketball-anfernee-hardaway-11-2085-back.webp",
+    "back_sm": "/cards/1996-skybox-usa-basketball-anfernee-hardaway-11-2085-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 2092,
     "slug": "1997-skybox-z-force-loy-vaught-35-2092",
     "title": "Loy Vaught #35 | 1997 Skybox Z Force | LA Clippers",
