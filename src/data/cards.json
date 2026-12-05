@@ -1152,6 +1152,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 2108,
+    "slug": "1996-fleer-metal-alonzo-mourning-53-2108",
+    "title": "Alonzo Mourning #53 | 1996 Fleer Metal | Miami Heat",
+    "player": "Alonzo Mourning",
+    "number": "53",
+    "year": "1996",
+    "set": "Fleer Metal",
+    "sport": "Basketball",
+    "team": "Miami Heat",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1996-fleer-metal-alonzo-mourning-53-2108-front.webp",
+    "front_sm": "/cards/1996-fleer-metal-alonzo-mourning-53-2108-front-sm.webp",
+    "back": "/cards/1996-fleer-metal-alonzo-mourning-53-2108-back.webp",
+    "back_sm": "/cards/1996-fleer-metal-alonzo-mourning-53-2108-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 2132,
     "slug": "1996-fleer-metal-robert-parish-159-2132",
     "title": "Robert Parish #159 | 1996 Fleer Metal | Chicago Bulls",
@@ -1203,6 +1221,24 @@
     "front_sm": "/cards/1996-fleer-david-robinson-100-2167-front-sm.webp",
     "back": "/cards/1996-fleer-david-robinson-100-2167-back.webp",
     "back_sm": "/cards/1996-fleer-david-robinson-100-2167-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
+    "id": 2180,
+    "slug": "1995-collectors-choice-scottie-pippen-369-2180",
+    "title": "Scottie Pippen #369 | 1995 Collector's Choice | Chicago Bulls",
+    "player": "Scottie Pippen",
+    "number": "369",
+    "year": "1995",
+    "set": "Collector's Choice",
+    "sport": "Basketball",
+    "team": "Chicago Bulls",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1995-collectors-choice-scottie-pippen-369-2180-front.webp",
+    "front_sm": "/cards/1995-collectors-choice-scottie-pippen-369-2180-front-sm.webp",
+    "back": "/cards/1995-collectors-choice-scottie-pippen-369-2180-back.webp",
+    "back_sm": "/cards/1995-collectors-choice-scottie-pippen-369-2180-back-sm.webp",
     "pack": "sleeve"
   },
   {
