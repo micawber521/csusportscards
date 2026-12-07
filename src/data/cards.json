@@ -1422,6 +1422,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 2445,
+    "slug": "1996-fleer-loy-vaught-50-2445",
+    "title": "Loy Vaught #50 | 1996 Fleer | LA Clippers",
+    "player": "Loy Vaught",
+    "number": "50",
+    "year": "1996",
+    "set": "Fleer",
+    "sport": "Basketball",
+    "team": "LA Clippers",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1996-fleer-loy-vaught-50-2445-front.webp",
+    "front_sm": "/cards/1996-fleer-loy-vaught-50-2445-front-sm.webp",
+    "back": "/cards/1996-fleer-loy-vaught-50-2445-back.webp",
+    "back_sm": "/cards/1996-fleer-loy-vaught-50-2445-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 2498,
     "slug": "1997-skybox-z-force-karl-malone-32-2498",
     "title": "Karl Malone #32 | 1997 Skybox Z Force | Utah Jazz",
