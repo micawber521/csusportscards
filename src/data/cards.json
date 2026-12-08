@@ -1620,6 +1620,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 2582,
+    "slug": "1994-skybox-premium-shaquille-oneal-118-2582",
+    "title": "Shaquille O'Neal #118 | 1994 SkyBox Premium | Orlando Magic",
+    "player": "Shaquille O'Neal",
+    "number": "118",
+    "year": "1994",
+    "set": "SkyBox Premium",
+    "sport": "Basketball",
+    "team": "Orlando Magic",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1994-skybox-premium-shaquille-oneal-118-2582-front.webp",
+    "front_sm": "/cards/1994-skybox-premium-shaquille-oneal-118-2582-front-sm.webp",
+    "back": "/cards/1994-skybox-premium-shaquille-oneal-118-2582-back.webp",
+    "back_sm": "/cards/1994-skybox-premium-shaquille-oneal-118-2582-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 2603,
     "slug": "1990-pro-set-bob-griese-24-2603",
     "title": "Bob Griese #24 | 1990 Pro Set | Miami Dolphins",
@@ -4065,6 +4083,24 @@
     "front_sm": "/cards/1995-topps-warren-moon-405-4975-front-sm.webp",
     "back": "/cards/1995-topps-warren-moon-405-4975-back.webp",
     "back_sm": "/cards/1995-topps-warren-moon-405-4975-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
+    "id": 4978,
+    "slug": "1983-topps-jack-lambert-363-4978",
+    "title": "Jack Lambert #363 | 1983 Topps | Pittsburgh Steelers",
+    "player": "Jack Lambert",
+    "number": "363",
+    "year": "1983",
+    "set": "Topps",
+    "sport": "Football",
+    "team": "Pittsburgh Steelers",
+    "condition": "Poor",
+    "price_cents": 125,
+    "front": "/cards/1983-topps-jack-lambert-363-4978-front.webp",
+    "front_sm": "/cards/1983-topps-jack-lambert-363-4978-front-sm.webp",
+    "back": "/cards/1983-topps-jack-lambert-363-4978-back.webp",
+    "back_sm": "/cards/1983-topps-jack-lambert-363-4978-back-sm.webp",
     "pack": "sleeve"
   },
   {
