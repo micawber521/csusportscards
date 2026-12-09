@@ -1692,6 +1692,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 2702,
+    "slug": "1997-collectors-choice-steve-kerr-21-2702",
+    "title": "Steve Kerr #21 | 1997 Collector's Choice | Chicago Bulls",
+    "player": "Steve Kerr",
+    "number": "21",
+    "year": "1997",
+    "set": "Collector's Choice",
+    "sport": "Basketball",
+    "team": "Chicago Bulls",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1997-collectors-choice-steve-kerr-21-2702-front.webp",
+    "front_sm": "/cards/1997-collectors-choice-steve-kerr-21-2702-front-sm.webp",
+    "back": "/cards/1997-collectors-choice-steve-kerr-21-2702-back.webp",
+    "back_sm": "/cards/1997-collectors-choice-steve-kerr-21-2702-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 2810,
     "slug": "1996-fleer-shaquille-oneal-138-2810",
     "title": "Shaquille O'Neal #138 | 1996 Fleer | Orlando Magic",
@@ -1725,6 +1743,24 @@
     "front_sm": "/cards/1996-fleer-david-robinson-143-2830-front-sm.webp",
     "back": "/cards/1996-fleer-david-robinson-143-2830-back.webp",
     "back_sm": "/cards/1996-fleer-david-robinson-143-2830-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
+    "id": 2888,
+    "slug": "1995-topps-david-robinson-29-2888",
+    "title": "David Robinson #29 | 1995 Topps | San Antonio Spurs",
+    "player": "David Robinson",
+    "number": "29",
+    "year": "1995",
+    "set": "Topps",
+    "sport": "Basketball",
+    "team": "San Antonio Spurs",
+    "condition": "Near mint or better",
+    "price_cents": 195,
+    "front": "/cards/1995-topps-david-robinson-29-2888-front.webp",
+    "front_sm": "/cards/1995-topps-david-robinson-29-2888-front-sm.webp",
+    "back": "/cards/1995-topps-david-robinson-29-2888-back.webp",
+    "back_sm": "/cards/1995-topps-david-robinson-29-2888-back-sm.webp",
     "pack": "sleeve"
   },
   {
@@ -2859,6 +2895,24 @@
     "front_sm": "/cards/1994-hoops-power-ratings-vlade-divac-pr-25-4602-front-sm.webp",
     "back": "/cards/1994-hoops-power-ratings-vlade-divac-pr-25-4602-back.webp",
     "back_sm": "/cards/1994-hoops-power-ratings-vlade-divac-pr-25-4602-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
+    "id": 4608,
+    "slug": "1994-topps-will-shields-478-4608",
+    "title": "Will Shields #478 | 1994 Topps | Kansas City Chiefs",
+    "player": "Will Shields",
+    "number": "478",
+    "year": "1994",
+    "set": "Topps",
+    "sport": "Football",
+    "team": "Kansas City Chiefs",
+    "condition": "Near mint or better",
+    "price_cents": 595,
+    "front": "/cards/1994-topps-will-shields-478-4608-front.webp",
+    "front_sm": "/cards/1994-topps-will-shields-478-4608-front-sm.webp",
+    "back": "/cards/1994-topps-will-shields-478-4608-back.webp",
+    "back_sm": "/cards/1994-topps-will-shields-478-4608-back-sm.webp",
     "pack": "sleeve"
   },
   {
@@ -5253,6 +5307,24 @@
     "front_sm": "/cards/1993-topps-ken-norton-323-5230-front-sm.webp",
     "back": "/cards/1993-topps-ken-norton-323-5230-back.webp",
     "back_sm": "/cards/1993-topps-ken-norton-323-5230-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
+    "id": 5231,
+    "slug": "1999-upper-deck-victory-antonio-freeman-290-5231",
+    "title": "Antonio Freeman #290 | 1999 Upper Deck Victory | Green Bay Packers",
+    "player": "Antonio Freeman",
+    "number": "290",
+    "year": "1999",
+    "set": "Upper Deck Victory",
+    "sport": "Football",
+    "team": "Green Bay Packers",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1999-upper-deck-victory-antonio-freeman-290-5231-front.webp",
+    "front_sm": "/cards/1999-upper-deck-victory-antonio-freeman-290-5231-front-sm.webp",
+    "back": "/cards/1999-upper-deck-victory-antonio-freeman-290-5231-back.webp",
+    "back_sm": "/cards/1999-upper-deck-victory-antonio-freeman-290-5231-back-sm.webp",
     "pack": "sleeve"
   },
   {
