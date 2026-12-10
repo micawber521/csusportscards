@@ -1764,6 +1764,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 2901,
+    "slug": "1995-topps-david-robinson-8-2901",
+    "title": "David Robinson #8 | 1995 Topps | San Antonio Spurs",
+    "player": "David Robinson",
+    "number": "8",
+    "year": "1995",
+    "set": "Topps",
+    "sport": "Basketball",
+    "team": "San Antonio Spurs",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1995-topps-david-robinson-8-2901-front.webp",
+    "front_sm": "/cards/1995-topps-david-robinson-8-2901-front-sm.webp",
+    "back": "/cards/1995-topps-david-robinson-8-2901-back.webp",
+    "back_sm": "/cards/1995-topps-david-robinson-8-2901-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 2911,
     "slug": "1997-skybox-z-force-david-robinson-203-2911",
     "title": "David Robinson #203 | 1997 Skybox Z Force | San Antonio Spurs",
@@ -2751,6 +2769,24 @@
     "front_sm": "/cards/1990-fleer-sam-mitchell-114-4579-front-sm.webp",
     "back": "/cards/1990-fleer-sam-mitchell-114-4579-back.webp",
     "back_sm": "/cards/1990-fleer-sam-mitchell-114-4579-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
+    "id": 4584,
+    "slug": "1990-panini-score-joe-montana-582-4584",
+    "title": "Joe Montana #582 | 1990 Panini Score | San Francisco 49ers",
+    "player": "Joe Montana",
+    "number": "582",
+    "year": "1990",
+    "set": "Panini Score",
+    "sport": "Football",
+    "team": "San Francisco 49ers",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1990-panini-score-joe-montana-582-4584-front.webp",
+    "front_sm": "/cards/1990-panini-score-joe-montana-582-4584-front-sm.webp",
+    "back": "/cards/1990-panini-score-joe-montana-582-4584-back.webp",
+    "back_sm": "/cards/1990-panini-score-joe-montana-582-4584-back-sm.webp",
     "pack": "sleeve"
   },
   {
