@@ -2070,6 +2070,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 3184,
+    "slug": "1994-fleer-young-lions-alonzo-mourning-4-3184",
+    "title": "Alonzo Mourning #4 | 1994 Fleer Young Lions | Charlotte Hornets",
+    "player": "Alonzo Mourning",
+    "number": "4",
+    "year": "1994",
+    "set": "Fleer Young Lions",
+    "sport": "Basketball",
+    "team": "Charlotte Hornets",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1994-fleer-young-lions-alonzo-mourning-4-3184-front.webp",
+    "front_sm": "/cards/1994-fleer-young-lions-alonzo-mourning-4-3184-front-sm.webp",
+    "back": "/cards/1994-fleer-young-lions-alonzo-mourning-4-3184-back.webp",
+    "back_sm": "/cards/1994-fleer-young-lions-alonzo-mourning-4-3184-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 3186,
     "slug": "1994-topps-barry-sanders-542-3186",
     "title": "Barry Sanders #542 | 1994 Topps | Detroit Lions",
