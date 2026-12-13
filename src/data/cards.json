@@ -2322,6 +2322,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 3865,
+    "slug": "1995-fleer-total-d-david-robinson-10-3865",
+    "title": "David Robinson #10 | 1995 Fleer Total D | San Antonio Spurs",
+    "player": "David Robinson",
+    "number": "10",
+    "year": "1995",
+    "set": "Fleer Total D",
+    "sport": "Basketball",
+    "team": "San Antonio Spurs",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1995-fleer-total-d-david-robinson-10-3865-front.webp",
+    "front_sm": "/cards/1995-fleer-total-d-david-robinson-10-3865-front-sm.webp",
+    "back": "/cards/1995-fleer-total-d-david-robinson-10-3865-back.webp",
+    "back_sm": "/cards/1995-fleer-total-d-david-robinson-10-3865-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 3870,
     "slug": "1996-ultra-david-robinson-101-3870",
     "title": "David Robinson #101 | 1996 Ultra | San Antonio Spurs",
