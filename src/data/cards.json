@@ -2412,6 +2412,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 3895,
+    "slug": "1991-hoops-mcdonalds-magic-johnson-54-3895",
+    "title": "Magic Johnson #54 | 1991 Hoops McDonalds | Los Angeles Lakers",
+    "player": "Magic Johnson",
+    "number": "54",
+    "year": "1991",
+    "set": "Hoops McDonalds",
+    "sport": "Basketball",
+    "team": "Los Angeles Lakers",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1991-hoops-mcdonalds-magic-johnson-54-3895-front.webp",
+    "front_sm": "/cards/1991-hoops-mcdonalds-magic-johnson-54-3895-front-sm.webp",
+    "back": "/cards/1991-hoops-mcdonalds-magic-johnson-54-3895-back.webp",
+    "back_sm": "/cards/1991-hoops-mcdonalds-magic-johnson-54-3895-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 3901,
     "slug": "1992-fleer-larry-nance-276-3901",
     "title": "Larry Nance #276 | 1992 Fleer | Cleveland Cavaliers",
