@@ -3240,6 +3240,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 4693,
+    "slug": "1994-collectors-choice-bill-cartwright-242-4693",
+    "title": "Bill Cartwright #242 | 1994 Collector's Choice | SuperSonics",
+    "player": "Bill Cartwright",
+    "number": "242",
+    "year": "1994",
+    "set": "Collector's Choice",
+    "sport": "Basketball",
+    "team": "SuperSonics",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1994-collectors-choice-bill-cartwright-242-4693-front.webp",
+    "front_sm": "/cards/1994-collectors-choice-bill-cartwright-242-4693-front-sm.webp",
+    "back": "/cards/1994-collectors-choice-bill-cartwright-242-4693-back.webp",
+    "back_sm": "/cards/1994-collectors-choice-bill-cartwright-242-4693-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 4699,
     "slug": "1992-upper-deck-mcdonalds-tom-gugliotta-p50-4699",
     "title": "Tom Gugliotta #P50 | 1992 Upper Deck McDonald's | Bullets",
