@@ -3924,6 +3924,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 4881,
+    "slug": "1992-upper-deck-mcdonalds-reggie-miller-p18-4881",
+    "title": "Reggie Miller #P18 | 1992 Upper Deck McDonald's | Indiana Pacers",
+    "player": "Reggie Miller",
+    "number": "P18",
+    "year": "1992",
+    "set": "Upper Deck McDonald's",
+    "sport": "Basketball",
+    "team": "Indiana Pacers",
+    "condition": "Excellent",
+    "price_cents": 125,
+    "front": "/cards/1992-upper-deck-mcdonalds-reggie-miller-p18-4881-front.webp",
+    "front_sm": "/cards/1992-upper-deck-mcdonalds-reggie-miller-p18-4881-front-sm.webp",
+    "back": "/cards/1992-upper-deck-mcdonalds-reggie-miller-p18-4881-back.webp",
+    "back_sm": "/cards/1992-upper-deck-mcdonalds-reggie-miller-p18-4881-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 4882,
     "slug": "1994-hoops-clyde-drexler-174-4882",
     "title": "Clyde Drexler #174 | 1994 Hoops | Portland Trail Blazers",
@@ -4083,6 +4101,24 @@
     "front_sm": "/cards/1991-hoops-mcdonalds-billy-owens-49-4919-front-sm.webp",
     "back": "/cards/1991-hoops-mcdonalds-billy-owens-49-4919-back.webp",
     "back_sm": "/cards/1991-hoops-mcdonalds-billy-owens-49-4919-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
+    "id": 4935,
+    "slug": "1994-hoops-tracy-murray-b-j-armstrong-reggie-miller-252-4935",
+    "title": "Tracy Murray / B.J. Armstrong / Reggie Miller #252 | 1994 Hoops",
+    "player": "Tracy Murray / B.J. Armstrong / Reggie Miller",
+    "number": "252",
+    "year": "1994",
+    "set": "Hoops",
+    "sport": "Basketball",
+    "team": "",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1994-hoops-tracy-murray-b-j-armstrong-reggie-miller-252-4935-front.webp",
+    "front_sm": "/cards/1994-hoops-tracy-murray-b-j-armstrong-reggie-miller-252-4935-front-sm.webp",
+    "back": "/cards/1994-hoops-tracy-murray-b-j-armstrong-reggie-miller-252-4935-back.webp",
+    "back_sm": "/cards/1994-hoops-tracy-murray-b-j-armstrong-reggie-miller-252-4935-back-sm.webp",
     "pack": "sleeve"
   },
   {
