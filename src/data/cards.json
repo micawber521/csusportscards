@@ -5922,6 +5922,24 @@
     "pack": "sleeve"
   },
   {
+    "id": 5686,
+    "slug": "1992-upper-deck-mcdonalds-kevin-mchale-p3-5686",
+    "title": "Kevin McHale #P3 | 1992 Upper Deck McDonald's | Boston Celtics",
+    "player": "Kevin McHale",
+    "number": "P3",
+    "year": "1992",
+    "set": "Upper Deck McDonald's",
+    "sport": "Basketball",
+    "team": "Boston Celtics",
+    "condition": "Near mint or better",
+    "price_cents": 125,
+    "front": "/cards/1992-upper-deck-mcdonalds-kevin-mchale-p3-5686-front.webp",
+    "front_sm": "/cards/1992-upper-deck-mcdonalds-kevin-mchale-p3-5686-front-sm.webp",
+    "back": "/cards/1992-upper-deck-mcdonalds-kevin-mchale-p3-5686-back.webp",
+    "back_sm": "/cards/1992-upper-deck-mcdonalds-kevin-mchale-p3-5686-back-sm.webp",
+    "pack": "sleeve"
+  },
+  {
     "id": 5687,
     "slug": "1992-upper-deck-mcdonalds-karl-malone-p40-5687",
     "title": "Karl Malone #P40 | 1992 Upper Deck McDonald's | Utah Jazz",
